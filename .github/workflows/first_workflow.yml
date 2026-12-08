@@ -8,3 +8,5 @@ jobs:
         run: echo "Hello World" 
       - name: second-step 
         run: echo "This is the second step"
+      - name: third-step 
+        run: echo "This is the third step" 
